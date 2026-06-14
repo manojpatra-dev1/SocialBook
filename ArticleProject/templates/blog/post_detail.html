@@ -1,0 +1,75 @@
+{% extends 'blog/base.html' %}
+
+{% block title %}
+Post-Details
+{% endblock %}
+
+{% block body %}
+
+<div class="container mt-4">
+
+    {% if post %}
+    <div class="content-section">
+
+
+        <article class="article-body">
+            <div class="article-metadata mb-3">
+                <img src="{{ post.author.profile.image.url }}" class="me-4"
+                     style="height: 80px;
+                            width: 100px;
+                            border-radius:50%;
+                            border:3px solid black ;">
+
+                <a href="#" class="article-author me-3">
+                    {{ post.author.username|capfirst }}
+                </a>
+
+                <small class="text-danger">
+                    {{ post.created_at|date:"F d, Y , h:i:s A" }}
+                </small>
+
+            </div>
+
+
+            <h2 class="article-title">
+                <a href="#" class="text-decoration-none">
+                    {{ post.title|capfirst }}
+                </a>
+                <!-- {{ post.title|upper }} -->
+                <!--  {{ post.title|lower }} -->
+            </h2>
+
+            <p class="article-content">
+                {{ post.content }}
+            </p>
+
+
+        </article>
+        <div class="action-buttons">
+
+            {% if request.user == post.author %}
+
+            <a href="{% url 'post-update' post.id %}"
+               class="update-btn">
+                Update
+            </a>
+
+            <a href="{% url 'post-delete' post.id %}" class="delete-btn ">
+                Delete
+            </a>
+
+            {% endif %}
+
+        </div>
+
+    </div>
+
+
+
+    {% else %}
+    <h1>Requested Post Not Available</h1>
+
+    {% endif %}
+</div>
+
+{% endblock %}

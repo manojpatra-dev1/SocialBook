@@ -1,0 +1,257 @@
+{% extends 'blog/base.html' %}
+
+{% block title %}
+Python Interview Page
+{% endblock %}
+
+{% block body %}
+
+<div style="
+    max-width: 1100px;
+    margin: 40px auto;
+    padding: 20px;
+    font-family: Arial, sans-serif;
+">
+
+    <!-- Header -->
+    <div style="
+        background: linear-gradient(135deg,#3776AB,#4B8BBE);
+        color: white;
+        padding: 35px;
+        border-radius: 18px;
+        text-align: center;
+        box-shadow: 0 6px 20px rgba(0,0,0,0.15);
+    ">
+        <h1 style="
+            margin: 0;
+            font-size: 42px;
+            letter-spacing: 1px;
+        ">
+            Python Interview Questions
+        </h1>
+
+        <p style="
+            margin-top: 10px;
+            font-size: 18px;
+            opacity: 0.9;
+        ">
+            Long Questions + MCQ Questions with Answers
+        </p>
+    </div>
+
+    <!-- Long Questions -->
+    <div style="
+        margin-top: 40px;
+        background: #ffffff;
+        padding: 30px;
+        border-radius: 18px;
+        box-shadow: 0 5px 18px rgba(0,0,0,0.1);
+    ">
+
+        <h2 style="
+            color: #3776AB;
+            margin-bottom: 25px;
+            border-bottom: 3px solid #3776AB;
+            padding-bottom: 10px;
+        ">
+            10 Long Python Interview Questions
+        </h2>
+
+        <ol style="
+            line-height: 2;
+            font-size: 18px;
+            color: #333;
+        ">
+            <li>Explain the difference between List, Tuple, Set, and Dictionary in Python.</li>
+
+            <li>What is Object-Oriented Programming in Python? Explain its four pillars.</li>
+
+            <li>What is the difference between shallow copy and deep copy in Python?</li>
+
+            <li>Explain Python decorators with an example.</li>
+
+            <li>What are Python generators and why are they useful?</li>
+
+            <li>Explain exception handling in Python using try, except, else, and finally.</li>
+
+            <li>What is the difference between multithreading and multiprocessing?</li>
+
+            <li>Explain *args and **kwargs in Python functions.</li>
+
+            <li>What is the difference between == and is operator in Python?</li>
+
+            <li>Explain Python modules and packages.</li>
+        </ol>
+
+    </div>
+
+    <!-- MCQ Questions -->
+    <div style="
+        margin-top: 40px;
+        background: #ffffff;
+        padding: 30px;
+        border-radius: 18px;
+        box-shadow: 0 5px 18px rgba(0,0,0,0.1);
+    ">
+
+        <h2 style="
+            color: #4B8BBE;
+            margin-bottom: 25px;
+            border-bottom: 3px solid #4B8BBE;
+            padding-bottom: 10px;
+        ">
+            10 Python MCQ Questions
+        </h2>
+
+        <ol style="
+            line-height: 2;
+            font-size: 18px;
+            color: #333;
+        ">
+
+            <li>
+                Which keyword is used to define a function in Python?<br>
+                A) function &nbsp;
+                B) define &nbsp;
+                C) def &nbsp;
+                D) func
+            </li>
+
+            <li>
+                Which data type is immutable?<br>
+                A) List &nbsp;
+                B) Dictionary &nbsp;
+                C) Set &nbsp;
+                D) Tuple
+            </li>
+
+            <li>
+                Which operator is used for exponentiation?<br>
+                A) ^ &nbsp;
+                B) ** &nbsp;
+                C) // &nbsp;
+                D) %
+            </li>
+
+            <li>
+                Which function is used to get user input?<br>
+                A) get() &nbsp;
+                B) scanf() &nbsp;
+                C) input() &nbsp;
+                D) cin()
+            </li>
+
+            <li>
+                Which keyword is used for loops in Python?<br>
+                A) repeat &nbsp;
+                B) loop &nbsp;
+                C) iterate &nbsp;
+                D) for
+            </li>
+
+            <li>
+                Which collection stores unique values?<br>
+                A) List &nbsp;
+                B) Tuple &nbsp;
+                C) Set &nbsp;
+                D) Dictionary
+            </li>
+
+            <li>
+                Which symbol is used for comments?<br>
+                A) // &nbsp;
+                B) # &nbsp;
+                C) <!-- --> &nbsp;
+                D) **
+            </li>
+
+            <li>
+                What is the output type of input() function?<br>
+                A) int &nbsp;
+                B) float &nbsp;
+                C) str &nbsp;
+                D) bool
+            </li>
+
+            <li>
+                Which keyword is used to handle exceptions?<br>
+                A) catch &nbsp;
+                B) except &nbsp;
+                C) error &nbsp;
+                D) final
+            </li>
+
+            <li>
+                Which method adds an item to a list?<br>
+                A) insert() &nbsp;
+                B) add() &nbsp;
+                C) append() &nbsp;
+                D) push()
+            </li>
+
+        </ol>
+
+    </div>
+
+    <!-- Answers Button -->
+    <div style="
+        text-align: center;
+        margin-top: 40px;
+    ">
+
+        <button onclick="document.getElementById('answers').style.display='block'"
+        style="
+            background: linear-gradient(135deg,#3776AB,#4B8BBE);
+            color: white;
+            border: none;
+            padding: 16px 40px;
+            font-size: 20px;
+            border-radius: 35px;
+            cursor: pointer;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+        ">
+            Show All Answers
+        </button>
+
+    </div>
+
+    <!-- Answers Section -->
+    <div id="answers" style="
+        display: none;
+        margin-top: 40px;
+        background: #ffffff;
+        padding: 30px;
+        border-radius: 18px;
+        box-shadow: 0 5px 18px rgba(0,0,0,0.1);
+    ">
+
+        <h2 style="
+            color: #28a745;
+            border-bottom: 3px solid #28a745;
+            padding-bottom: 10px;
+        ">
+            MCQ Answers
+        </h2>
+
+        <ol style="
+            line-height: 2;
+            font-size: 18px;
+            color: #333;
+        ">
+            <li>C) def</li>
+            <li>D) Tuple</li>
+            <li>B) **</li>
+            <li>C) input()</li>
+            <li>D) for</li>
+            <li>C) Set</li>
+            <li>B) #</li>
+            <li>C) str</li>
+            <li>B) except</li>
+            <li>C) append()</li>
+        </ol>
+
+    </div>
+
+</div>
+
+{% endblock %}

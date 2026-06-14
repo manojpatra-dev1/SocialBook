@@ -1,0 +1,23 @@
+{% extends 'blog/base.html' %}
+
+{% block title %}
+post-delete
+{% endblock %}
+
+
+{% block body %}
+
+{% if post %}
+<div class="content-section">
+    <h2>Are Sure Delete This <u>{{ post.title }}</u> object?</h2>
+    <form method="POST">
+        {% csrf_token %}
+        <div class="mt-5">
+            <input type="submit" value="Yes, I am sure " class="btn btn-danger mt-3">
+            <a href="{% url 'home-page' %}" class="btn btn-primary ms-3">No take me back</a>
+        </div>
+    </form>
+</div>
+{% endif %}
+
+{% endblock %}

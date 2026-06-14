@@ -1,0 +1,532 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* BODY*/
+
+body {
+  background: linear-gradient(135deg, #0f766e, #2563eb);
+
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+
+  margin: 100px 0;
+}
+
+/*
+   FOOTER
+ */
+
+footer {
+  position: fixed;
+
+  bottom: 0;
+
+  width: 100%;
+
+  background: black;
+
+  color: white;
+
+  text-align: center;
+
+  padding: 15px;
+}
+
+/* =========================
+   NAVBAR
+========================= */
+
+.navbar {
+  box-shadow: 0px 3px 15px rgba(0, 0, 0, 0.1);
+}
+
+/* =========================
+   BLOG CARD
+========================= */
+
+.content-section {
+  background: white;
+
+  padding: 35px;
+
+  margin: 35px auto;
+
+  width: 100%;
+
+  max-width: 750px;
+
+  border-radius: 20px;
+
+  border: 2px solid #dcdcdc;
+
+  box-shadow: 0px 5px 20px rgba(0, 0, 0, 0.12);
+
+  transition: 0.3s ease;
+}
+
+.content-section:hover {
+  transform: translateY(-5px);
+
+  box-shadow: 0px 10px 25px rgba(0, 0, 0, 0.18);
+}
+
+/* =========================
+   METADATA
+========================= */
+
+.article-metadata {
+  border-bottom: 1px solid #ddd;
+
+  padding-bottom: 12px;
+
+  margin-bottom: 22px;
+}
+
+/* =========================
+   AUTHOR
+========================= */
+
+.article-author {
+  text-decoration: none;
+
+  background: #5293f4;
+
+  color: white;
+
+  padding: 8px 16px;
+
+  border-radius: 50px;
+
+  font-size: 16px;
+
+  font-weight: 600;
+
+  transition: 0.3s ease;
+}
+
+.article-author:hover {
+  background: #061f44;
+
+  color: white;
+}
+
+/* =========================
+   DATE
+========================= */
+
+.text-danger {
+  font-size: 15px;
+
+  color: #ff4d4d !important;
+}
+
+/* =========================
+   TITLE
+========================= */
+
+.article-title {
+  background: #b7f774;
+
+  padding: 10px 18px;
+
+  font-weight: 600;
+
+  color: #1e293b;
+
+  margin-top: 20px;
+
+  margin-bottom: 20px;
+
+  border-radius: 10px;
+
+  display: inline-block;
+
+  transition: 0.3s ease;
+}
+
+.article-title:hover {
+  background: #1f7a1f;
+
+  color: white;
+}
+
+/* =========================
+   CONTENT
+========================= */
+
+.article-content {
+  color: #444;
+
+  font-size: 18px;
+
+  line-height: 1.8;
+
+  font-weight: 500;
+}
+
+/* =========================
+   FORM
+========================= */
+
+#create_form {
+  max-width: 700px;
+
+  margin: 40px auto;
+
+  padding: 35px;
+
+  background: white;
+
+  border-radius: 18px;
+
+  border: 1px solid #dbe4ee;
+
+  box-shadow: 0px 6px 18px rgba(0, 0, 0, 0.12);
+
+  transition: 0.3s ease;
+}
+
+/* FORM HOVER */
+
+#create_form:hover {
+  transform: translateY(-5px);
+
+  box-shadow: 0px 12px 28px rgba(0, 0, 0, 0.18);
+}
+
+/* =========================
+   INPUTS
+========================= */
+
+#create_form input,
+#create_form textarea,
+#create_form select {
+  width: 100%;
+
+  padding: 13px;
+
+  margin-top: 8px;
+
+  margin-bottom: 20px;
+
+  border: 2px solid #d6d6d6;
+
+  border-radius: 10px;
+
+  font-size: 16px;
+
+  background: #f9fbfd;
+
+  transition: 0.3s ease;
+}
+
+/* INPUT FOCUS */
+
+#create_form input:focus,
+#create_form textarea:focus,
+#create_form select:focus {
+  outline: none;
+
+  border-color: #4b7bec;
+
+  background: white;
+
+  box-shadow: 0px 0px 8px rgba(75, 123, 236, 0.25);
+}
+
+/* =========================
+   LABELS
+========================= */
+
+#create_form label {
+  font-weight: 600;
+
+  color: #333;
+}
+
+/* =========================
+   TEXTAREA
+========================= */
+
+#create_form textarea {
+  min-height: 180px;
+
+  resize: vertical;
+}
+
+/* =========================
+   BUTTON
+========================= */
+
+#create_form button {
+  width: 100%;
+
+  padding: 14px;
+
+  border: none;
+
+  border-radius: 12px;
+
+  background: #4b7bec;
+
+  color: white;
+
+  font-size: 18px;
+
+  font-weight: 600;
+
+  cursor: pointer;
+
+  transition: 0.3s ease;
+}
+
+/* BUTTON HOVER */
+
+#create_form button:hover {
+  background: #274b9f;
+
+  transform: translateY(-2px);
+
+  box-shadow: 0px 6px 16px rgba(39, 75, 159, 0.3);
+}
+
+/* =========================
+   ACTION BUTTONS
+========================= */
+
+.action-buttons a {
+  display: inline-block;
+
+  padding: 10px 24px;
+
+  margin-right: 12px;
+
+  text-decoration: none;
+
+  border-radius: 10px;
+
+  font-size: 16px;
+
+  font-weight: 600;
+
+  color: white;
+
+  transition: 0.3s ease;
+}
+
+/* UPDATE */
+
+.update-btn {
+  background: #4b7bec;
+}
+
+.update-btn:hover {
+  background: #1d4fbf;
+
+  transform: translateY(-3px);
+}
+
+/* DELETE */
+
+.delete-btn {
+  background: #ff5e57;
+}
+
+.delete-btn:hover {
+  background: #d63031;
+
+  transform: translateY(-3px);
+}
+
+/* FACEBOOK NAVBAR */
+
+.facebook-navbar {
+    background: rgba(15, 23, 42, 0.96);
+    backdrop-filter: blur(15px);
+    padding: 12px 25px;
+    box-shadow: 0 4px 20px rgba(0,0,0,0.25);
+    border-bottom: 1px solid rgba(255,255,255,0.08);
+}
+
+.fb-logo {
+    font-size: 30px;
+    font-weight: 800;
+    color: #60a5fa !important;
+    letter-spacing: 1px;
+    transition: 0.3s;
+}
+
+.fb-logo:hover {
+    color: #93c5fd !important;
+}
+
+.search-box {
+    width: 350px;
+}
+
+.search-box input {
+    border: none;
+    background: #1e293b;
+    color: white;
+    border-radius: 50px;
+    padding: 12px 20px;
+}
+
+.search-box input::placeholder {
+    color: #94a3b8;
+}
+
+.search-box input:focus {
+    background: #334155;
+    color: white;
+    box-shadow: 0 0 0 3px rgba(59,130,246,0.25);
+}
+
+.facebook-navbar .nav-link {
+    font-weight: 600;
+    color: #cbd5e1 !important;
+    margin: 0 5px;
+    padding: 10px 18px !important;
+    border-radius: 12px;
+    transition: all 0.3s ease;
+}
+
+.facebook-navbar .nav-link:hover {
+    background: rgba(255,255,255,0.08);
+    color: white !important;
+    transform: translateY(-2px);
+}
+
+.facebook-navbar .nav-link.active {
+    background: #3b82f6;
+    color: white !important;
+}
+
+.profile-nav {
+    background: #2563eb;
+    color: white !important;
+    border-radius: 50px;
+    padding: 10px 18px !important;
+}
+
+.profile-nav:hover {
+    background: #1d4ed8 !important;
+}
+
+.navbar-toggler {
+    border: none;
+}
+
+.navbar-toggler:focus {
+    box-shadow: none;
+}
+
+.navbar-toggler-icon {
+    filter: invert(1);
+}
+
+@media (max-width: 992px) {
+
+    .search-box {
+        width: 100%;
+        margin: 15px 0;
+    }
+
+    .facebook-navbar .nav-link {
+        margin: 5px 0;
+    }
+}
+.profile-nav {
+  background: #f0f2f5;
+  border-radius: 50px;
+}
+
+.social-stats {
+  display: flex;
+  gap: 15px;
+  margin-top: 15px;
+}
+
+.stat-box {
+  min-width: 120px;
+  background: #f8fafc;
+  border: 1px solid #e5e7eb;
+  border-radius: 15px;
+  padding: 12px;
+  text-align: center;
+  cursor: pointer;
+  transition: 0.3s;
+  transform: matrix(-4x);
+  background: #c3cad3;
+  color: #6f7378;
+}
+
+.stat-box:hover {
+  transform: translateY(-5px);
+  background: #1877f2;
+  color: white;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.2);
+}
+
+.stat-number {
+  font-size: 22px;
+  font-weight: 700;
+}
+
+.stat-label {
+  font-size: 14px;
+}
+
+.profile-card {
+  background: #ffffff;
+  border-radius: 20px;
+  padding: 30px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.08);
+}
+
+.profile-header {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+  flex-wrap: wrap;
+}
+.profile-image{
+    width:85px;
+    height:85px;
+    border-radius:50%;
+    object-fit:cover;
+    border:3px solid #1877f2;
+}
+
+.profile-name {
+  font-size: 32px;
+  font-weight: 700;
+  margin-bottom: 5px;
+}
+
+.profile-email {
+  color: #6c757d;
+  margin-bottom: 15px;
+}
+
+.follow-list {
+  margin-top: 10px;
+}
+
+.follow-user {
+  padding: 12px;
+  margin-bottom: 10px;
+  background: #f8fafc;
+  border-radius: 12px;
+  border: 1px solid #e2e8f0;
+  transition: 0.3s;
+  font-weight: 600;
+}
+
+.follow-user:hover {
+  background: #1877f2;
+  color: white;
+  transform: translateX(5px);
+}

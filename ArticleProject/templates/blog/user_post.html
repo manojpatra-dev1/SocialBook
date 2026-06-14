@@ -1,0 +1,135 @@
+{% extends 'blog/base.html' %}
+
+{% block title %}
+User-Post
+{% endblock %}
+
+{% block body %}
+
+<!-- PROFILE HEADER -->
+<div class="card shadow-sm mb-4 p-4">
+
+    <div class="d-flex align-items-center">
+
+        <img src="{{ profile_user.profile.image.url }}"
+             style="
+             width:100px;
+             height:100px;
+             border-radius:50%;
+             object-fit:cover;
+             border:3px solid #1877f2;">
+
+        <div class="ms-4">
+
+            <h2>{{ profile_user.username }}</h2>
+
+            <p class="text-muted mb-2">
+                {{ profile_user.email }}
+            </p>
+
+            <p>
+                Followers: {{ profile_user.followers.count }}
+                |
+                Following: {{ profile_user.following.count }}
+            </p>
+
+            {% if request.user != profile_user %}
+
+            <form method="POST"
+                  action="{% url 'follow-user' profile_user.username %}">
+
+                {% csrf_token %}
+
+                <button class="btn btn-primary">
+                    Follow
+                </button>
+
+            </form>
+
+            {% endif %}
+
+        </div>
+
+    </div>
+
+</div>
+
+<!-- POSTS -->
+
+<div class="container mt-4">
+
+    {% if post_list %}
+
+        {% for post in post_list %}
+
+        <div class="content-section mb-4 p-4 shadow-sm rounded bg-white">
+
+            <article class="article-body">
+
+                <div class="article-metadata mb-3 d-flex align-items-center">
+
+                    <img src="{{ post.author.profile.image.url }}"
+                         class="me-4"
+                         style="
+                            height:80px;
+                            width:80px;
+                            border-radius:50%;
+                            border:3px solid black;
+                            object-fit:cover;
+                         ">
+
+                    <div>
+
+                        <a href="{% url 'user-post-list' post.author.username %}"
+                           class="article-author me-3 text-decoration-none fw-bold fs-5">
+
+                            {{ post.author.username|capfirst }}
+
+                        </a>
+
+                        <br>
+
+                        <small class="text-danger">
+                            {{ post.created_at|date:'F d, Y , h:i:s A' }}
+                        </small>
+
+                    </div>
+
+                </div>
+
+                <h2 class="article-title">
+
+                    <a href="{% url 'post-detail' post.id %}"
+                       class="text-decoration-none text-dark">
+
+                        {{ post.title|capfirst }}
+
+                    </a>
+
+                </h2>
+
+                <p class="article-content mt-3">
+                    {{ post.content }}
+                </p>
+
+            </article>
+
+        </div>
+
+        {% endfor %}
+
+    {% else %}
+
+        <div class="content-section text-center p-5 bg-white rounded shadow-sm">
+
+            <h2>No Posts Available</h2>
+
+        </div>
+
+    {% endif %}
+
+    {% include 'blog/pagination.html' %}
+
+</div>
+
+{% endblock %}

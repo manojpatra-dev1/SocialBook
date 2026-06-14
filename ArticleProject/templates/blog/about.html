@@ -1,0 +1,63 @@
+{% extends 'blog/base.html' %}
+
+{% block title %}
+About-Page
+{% endblock %}
+
+{% block body %}
+
+<div class="container mt-5">
+
+    <table style="
+        width: 100%;
+        border-collapse: collapse;
+        background: #ffffff;
+        border-radius: 12px;
+        overflow: hidden;
+        box-shadow: 0 4px 12px rgba(0,0,0,0.15);
+        font-family: Arial, sans-serif;
+    ">
+
+        <thead>
+            <tr>
+                <th style="
+                    background: linear-gradient(90deg, #4e73df, #6f42c1);
+                    color: white;
+                    padding: 20px;
+                    font-size: 32px;
+                    text-align: center;
+                    letter-spacing: 1px;
+                ">
+                    About Us
+                </th>
+            </tr>
+        </thead>
+
+        <tbody>
+            <tr>
+                <td style="
+                    padding: 30px;
+                    font-size: 18px;
+                    line-height: 1.9;
+                    color: #444;
+                    background: #f8f9fc;
+                    text-align: justify;
+                ">
+                    This is basically a Social Media related website.
+                    In this website we handle the Register Page,
+                    Login Page, Logout Page, and Add Post features.
+
+                    Only logged-in users can update or delete their own posts.
+                    If another person tries to update or delete someone else's post,
+                    the system directly redirects them to the Login Page.
+                    After successful authentication, only the actual owner of the post
+                    is allowed to update or delete it.
+                </td>
+            </tr>
+        </tbody>
+
+    </table>
+
+</div>
+
+{% endblock %}
